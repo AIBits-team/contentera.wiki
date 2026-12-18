@@ -13,6 +13,8 @@ for the schema endpoints).
 | Route                         | What it does                                                                                                   |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------- |
 | `/login`                      | Email and password sign in. Shows the `Retry-After` countdown after a 429 `too_many_attempts`.                 |
+| `/home`                       | Where a person lands after signing in: greeting, a chatbox that hands its prompt to the Assistant, suggestions, the change sets that wait for them, and their recent conversations (kept in this browser only, per person, cleared on sign out). |
+| `/agent`                      | Assistant: your agent, its budgets and token, and the conversation. Reopens one with `?conversation=<id>`.     |
 | `/content`                    | Content studio home. The sidebar lists every collection from `GET /schema`.                                    |
 | `/content/{collection}`       | Items table: server-side pagination, sort, column selection (`fields=`), `total_count`, search, filter builder, bulk delete. |
 | `/content/{collection}/new`   | Create form generated from the field definitions (all Phase 1 types). 4xx/422 errors are mapped onto fields.   |
